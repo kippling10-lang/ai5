@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>논문으로 읽는 최신 과학</title>
+  <meta name="description" content="2025년에 발표된 주요 논문 네 편을 쉬운 말로 풀어 설명합니다: 암흑에너지, 양자 오류 정정, 맞춤형 유전자 편집, 화성의 잠재적 생명 흔적.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><i class="fa-solid fa-flask-vial"></i> 논문으로 읽는 최신 과학</a>
+      <nav class="site-nav" aria-label="주요 섹션">
+        <a href="#cosmos"><i class="fa-solid fa-meteor"></i><span>우주</span></a>
+        <a href="#quantum"><i class="fa-solid fa-microchip"></i><span>양자</span></a>
+        <a href="#gene"><i class="fa-solid fa-dna"></i><span>유전자</span></a>
+        <a href="#mars"><i class="fa-solid fa-user-astronaut"></i><span>화성</span></a>
+        <a href="#refs"><i class="fa-solid fa-book"></i><span>참고문헌</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <img class="hero-img" src="images/mars-selfie.jpg" alt="화성 탐사 로버 퍼서비어런스가 'Cheyava Falls' 암석 옆에서 찍은 셀피">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-text">
+        <p class="eyebrow"><i class="fa-regular fa-calendar"></i> 2025년 발표 논문 4편</p>
+        <h1>올해 과학이 바꾼<br>네 가지 질문</h1>
+        <p class="lead">우주는 어떻게 팽창하는가, 양자컴퓨터는 실수를 고칠 수 있는가, 한 사람만을 위한 유전자 치료가 가능한가, 화성에 생명이 있었는가. 동료 심사를 거친 원 논문을 바탕으로 무엇이 밝혀졌고 무엇이 아직 모르는 것인지 정리했습니다.</p>
+        <a class="btn" href="#cosmos">읽기 시작 <i class="fa-solid fa-arrow-down"></i></a>
+      </div>
+      <p class="hero-credit">사진: NASA/JPL-Caltech/MSSS (PIA26344)</p>
+    </section>
+
+    <section class="wrap overview" aria-label="요약">
+      <a class="ov-card" href="#cosmos">
+        <i class="fa-solid fa-meteor"></i>
+        <h3>암흑에너지가 약해지고 있다?</h3>
+        <p>1,400만 개 은하와 퀘이사 지도</p>
+      </a>
+      <a class="ov-card" href="#quantum">
+        <i class="fa-solid fa-microchip"></i>
+        <h3>클수록 정확해지는 양자 큐비트</h3>
+        <p>오류 정정 '문턱' 아래로 진입</p>
+      </a>
+      <a class="ov-card" href="#gene">
+        <i class="fa-solid fa-dna"></i>
+        <h3>환자 한 명을 위한 유전자 편집</h3>
+        <p>약 6개월 만에 설계부터 투여까지</p>
+      </a>
+      <a class="ov-card" href="#mars">
+        <i class="fa-solid fa-user-astronaut"></i>
+        <h3>화성 암석의 표범 무늬</h3>
+        <p>'잠재적 생명 흔적'의 의미</p>
+      </a>
+    </section>
+
+    <!-- 1. DESI -->
+    <article id="cosmos" class="topic">
+      <div class="wrap topic-grid">
+        <div class="topic-head">
+          <span class="tag tag-cosmos"><i class="fa-solid fa-meteor"></i> 우주론</span>
+          <h2>우주를 밀어내는 힘, 암흑에너지는 변하고 있을까</h2>
+          <p class="paper-line"><i class="fa-regular fa-file-lines"></i> DESI Collaboration, <em>DESI DR2 Results II</em>, arXiv:2503.14738 (2025)</p>
+        </div>
+
+        <figure class="topic-fig">
+          <img src="images/desi.jpg" alt="키트피크 천문대 메이올 4미터 망원경에 설치된 DESI 분광기" loading="lazy">
+          <figcaption>미국 키트피크 천문대 메이올 4m 망원경에 설치된 DESI. 광섬유 5,000개로 은하 5,000개의 빛을 한 번에 받아 거리를 잽니다.<br><small>KPNO/NOIRLab/NSF/AURA/P. Marenfeld, CC BY 4.0</small></figcaption>
+        </figure>
+
+        <div class="topic-body">
+          <h3><i class="fa-solid fa-circle-question"></i> 무엇을 알고 싶었나</h3>
+          <p>우주는 팽창하고 있고, 그 팽창은 점점 빨라지고 있습니다. 과학자들은 그 원인을 '암흑에너지'라고 부르고, 표준 우주 모형(ΛCDM)에서는 이 에너지의 세기가 시간이 지나도 변하지 않는 상수라고 가정합니다. DESI(암흑에너지 분광 관측기)는 이 가정이 맞는지 확인하기 위한 관측 사업입니다.</p>
+
+          <h3><i class="fa-solid fa-ruler-combined"></i> 어떻게 쟀나</h3>
+          <p>초기 우주에서 퍼져 나간 음파의 흔적은 은하 분포에 일정한 간격(약 5억 광년)의 무늬를 남겼습니다. 이를 <strong>바리온 음향 진동(BAO)</strong>이라고 합니다. 이 간격은 '우주의 자' 역할을 해서, 시대별로 그 크기를 재면 우주가 언제 얼마나 빨리 팽창했는지 알 수 있습니다. 연구진은 3년간 관측한 1,400만 개 이상의 은하와 퀘이사로 이 자를 측정했습니다.</p>
+
+          <div class="stats">
+            <div class="stat"><span class="num">1,400만+</span><span class="lbl">관측한 은하와 퀘이사</span></div>
+            <div class="stat"><span class="num">3.1σ</span><span class="lbl">DESI + 우주배경복사 조합에서 '변하는 암흑에너지' 선호도</span></div>
+            <div class="stat"><span class="num">2.8–4.2σ</span><span class="lbl">초신성 자료까지 더했을 때</span></div>
+          </div>
+
+          <h3><i class="fa-solid fa-lightbulb"></i> 무엇이 밝혀졌나</h3>
+          <p>DESI 자료만 놓고 보면 표준 모형으로도 잘 설명됩니다. 그런데 우주배경복사, 초신성 관측과 함께 분석하면 <strong>암흑에너지의 세기가 시간에 따라 약해지는 모형</strong>이 더 잘 맞았습니다. 함께 쓴 초신성 자료에 따라 그 선호도는 2.8σ에서 4.2σ 사이였습니다. 같은 자료에서 세 종류 중성미자의 질량 합이 0.064 eV보다 작다는 상한도 얻었습니다(표준 모형 기준).</p>
+
+          <div class="note">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div><strong>주의해서 읽기</strong> 물리학에서 '발견'으로 인정받으려면 보통 5σ가 필요합니다. 이번 결과는 그 기준에 아직 미치지 못하는 '흥미로운 신호'이며, 어떤 초신성 자료를 쓰느냐에 따라 결과가 달라집니다. DESI는 관측을 계속해 5년 치 자료로 다시 검증할 예정입니다.</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2. Willow -->
+    <article id="quantum" class="topic alt">
+      <div class="wrap topic-grid">
+        <div class="topic-head">
+          <span class="tag tag-quantum"><i class="fa-solid fa-microchip"></i> 양자컴퓨팅</span>
+          <h2>크게 만들수록 실수가 줄어드는 양자 큐비트</h2>
+          <p class="paper-line"><i class="fa-regular fa-file-lines"></i> Google Quantum AI and Collaborators, <em>Nature</em> 638, 920–926 (2025)</p>
+        </div>
+
+        <figure class="topic-fig">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_003.png/1920px-Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_003.png" alt="와이어 본딩된 초전도 양자 칩" loading="lazy">
+          <figcaption>초전도 큐비트 칩의 예. 논문에 쓰인 Willow 칩도 같은 원리의 초전도 회로로 만들어졌습니다. (이 사진은 Willow가 아닌 6큐비트 칩입니다.)<br><small>OJB Quantum, CC BY 4.0, Wikimedia Commons</small></figcaption>
+        </figure>
+
+        <div class="topic-body">
+          <h3><i class="fa-solid fa-circle-question"></i> 무엇을 알고 싶었나</h3>
+          <p>양자컴퓨터의 기본 단위인 큐비트는 열, 전자기 잡음 같은 아주 작은 방해에도 쉽게 틀립니다. 해결책은 여러 개의 물리 큐비트를 묶어 하나의 '논리 큐비트'를 만들고 서로의 오류를 감시하게 하는 <strong>양자 오류 정정</strong>입니다. 하지만 큐비트를 더 묶으면 오류가 생길 곳도 늘어납니다. 개별 큐비트가 충분히 정확하지 않으면, 묶을수록 오히려 나빠집니다. 그 경계가 '문턱(threshold)'입니다.</p>
+
+          <h3><i class="fa-solid fa-gears"></i> 어떻게 실험했나</h3>
+          <p>105큐비트 칩 Willow에서 '표면 코드'라는 방식으로 논리 큐비트를 만들었습니다. 코드 거리(묶는 규모)를 3, 5, 7로 키워 가며 오류율이 어떻게 변하는지 쟀습니다. 가장 큰 거리 7 코드에는 101개의 큐비트가 쓰였습니다.</p>
+
+          <div class="stats">
+            <div class="stat"><span class="num">2.14배</span><span class="lbl">코드 거리를 2 늘릴 때마다 줄어든 논리 오류율</span></div>
+            <div class="stat"><span class="num">0.143%</span><span class="lbl">거리 7 코드의 사이클당 오류율</span></div>
+            <div class="stat"><span class="num">63µs</span><span class="lbl">실시간 디코더 평균 지연(거리 5)</span></div>
+          </div>
+
+          <h3><i class="fa-solid fa-lightbulb"></i> 무엇이 밝혀졌나</h3>
+          <p>규모를 키울 때마다 오류가 약 절반으로 줄었습니다. 즉 이 칩은 문턱 <strong>아래</strong>에서 작동했고, 이론대로라면 큐비트를 더 묶을수록 오류가 기하급수적으로 줄어듭니다. 게다가 오류를 사후에 계산하지 않고, 1.1µs 주기로 돌아가는 회로를 따라가며 실시간으로 해독하는 데도 성공했습니다.</p>
+
+          <div class="note">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div><strong>주의해서 읽기</strong> 실용적인 양자 알고리즘에는 오류율이 이보다 훨씬 낮아야 하고, 논리 큐비트도 수천 개가 필요합니다. 또 연구진은 약 한 시간에 한 번꼴로 여러 큐비트가 함께 틀리는 드문 사건이 성능의 한계가 된다는 것도 확인했습니다. 이번 결과는 '방향이 맞다'는 증명이지 완성이 아닙니다.</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3. Base editing -->
+    <article id="gene" class="topic">
+      <div class="wrap topic-grid">
+        <div class="topic-head">
+          <span class="tag tag-gene"><i class="fa-solid fa-dna"></i> 유전자 치료</span>
+          <h2>단 한 명의 환자를 위해 설계한 유전자 편집 치료</h2>
+          <p class="paper-line"><i class="fa-regular fa-file-lines"></i> Musunuru, Ahrens-Nicklas 외, <em>New England Journal of Medicine</em> 392, 2235–2243 (2025)</p>
+        </div>
+
+        <figure class="topic-fig contain">
+          <img src="images/cas9.png" alt="가이드 RNA, 표적 DNA와 결합한 Cas9 단백질의 3차원 구조" loading="lazy">
+          <figcaption>가이드 RNA(분홍), 표적 DNA(파랑)와 결합한 Cas9 단백질의 구조. 염기 편집기는 이 Cas9를 바탕으로 DNA를 자르지 않고 글자 하나만 바꾸도록 개량한 도구입니다.<br><small>PDB 4OO8, 시각화 Synpath, CC0</small></figcaption>
+        </figure>
+
+        <div class="topic-body">
+          <h3><i class="fa-solid fa-circle-question"></i> 무엇이 문제였나</h3>
+          <p>환자 KJ는 태어나자마자 <strong>CPS1 결핍증</strong> 진단을 받았습니다. 간에서 암모니아를 처리하는 효소가 만들어지지 않아 혈중 암모니아가 쌓이고, 뇌 손상이나 사망으로 이어질 수 있는 희귀 질환입니다. 표준 치료는 간 이식이지만, 아기가 큰 수술을 견딜 만큼 자라고 안정될 때까지 기다려야 합니다.</p>
+
+          <h3><i class="fa-solid fa-syringe"></i> 어떻게 치료했나</h3>
+          <p>연구진은 KJ의 유전자에서 문제가 되는 변이를 찾은 뒤, 그 글자 하나만 바로잡는 <strong>염기 편집기</strong>를 맞춤 설계했습니다. 편집기는 코로나19 mRNA 백신에도 쓰인 <strong>지질 나노입자</strong>에 담겨 정맥으로 투여됐고, 간세포에서 작동합니다. 생식세포가 아닌 체세포를 편집하므로 변화는 다음 세대로 전해지지 않습니다.</p>
+
+          <ol class="timeline">
+            <li><span class="t-when">출생 직후</span><span class="t-what">신생아기 발병형 CPS1 결핍증 진단</span></li>
+            <li><span class="t-when">2025년 2월 말</span><span class="t-what">맞춤 염기 편집 치료제 첫 투여</span></li>
+            <li><span class="t-when">2025년 3월, 4월</span><span class="t-what">추가 투여</span></li>
+            <li><span class="t-when">2025년 5월 15일</span><span class="t-what">NEJM에 결과 발표</span></li>
+          </ol>
+
+          <h3><i class="fa-solid fa-lightbulb"></i> 왜 중요한가</h3>
+          <p>미국 국립보건원(NIH)은 이를 한 환자에게 맞춤으로 투여된 첫 CRISPR 기반 치료 사례로 소개했습니다. 핵심은 '이 질환 하나를 고쳤다'보다 <strong>설계 틀을 재사용할 수 있다</strong>는 점입니다. 전달 수단과 편집기 골격은 그대로 두고 가이드 RNA만 바꾸면, 다른 변이를 가진 환자에게도 빠르게 적용할 수 있는 길이 열립니다.</p>
+
+          <div class="note">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div><strong>주의해서 읽기</strong> 환자 단 한 명에 대한 보고이며, 장기적인 효과와 안전성은 계속 추적해야 합니다. 희귀 변이마다 맞춤 치료제를 허가하고 생산하는 규제 체계와 비용 문제도 아직 풀리지 않았습니다.</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4. Mars -->
+    <article id="mars" class="topic alt">
+      <div class="wrap topic-grid">
+        <div class="topic-head">
+          <span class="tag tag-mars"><i class="fa-solid fa-user-astronaut"></i> 행성과학</span>
+          <h2>화성 암석의 '표범 무늬'는 생명의 흔적일까</h2>
+          <p class="paper-line"><i class="fa-regular fa-file-lines"></i> Hurowitz 외, <em>Nature</em> 645, 332–340 (2025)</p>
+        </div>
+
+        <figure class="topic-fig">
+          <img src="images/cheyava-falls.jpg" alt="Cheyava Falls 암석 표면. 붉은 바탕에 검은 테두리를 두른 밝은 반점이 흩어져 있다" loading="lazy">
+          <figcaption>퍼서비어런스가 촬영한 'Cheyava Falls' 암석. 붉은 이암 위에 검은 테두리를 두른 밝은 반점, 이른바 '표범 무늬'가 보입니다.<br><small>NASA/JPL-Caltech/MSSS (PIA26368), 퍼블릭 도메인</small></figcaption>
+        </figure>
+
+        <div class="topic-body">
+          <h3><i class="fa-solid fa-circle-question"></i> 어디에서 무엇을 봤나</h3>
+          <p>퍼서비어런스 로버는 옛 호수였던 화성 예제로 크레이터의 서쪽 가장자리, 강물이 흘러 들어오던 계곡 '네레트바 발리스'를 조사했습니다. 이곳의 <strong>브라이트 에인절 지층</strong>은 고운 진흙이 쌓여 굳은 이암입니다. 그중 'Cheyava Falls'라는 암석에서 작은 반점과 띠 모양 무늬가 발견됐고, 같은 곳에서 'Sapphire Canyon'이라는 시료를 채취했습니다.</p>
+
+          <h3><i class="fa-solid fa-magnifying-glass"></i> 무엇이 특별한가</h3>
+          <p>로버의 분광 장비는 이 무늬에서 <strong>유기 탄소</strong>와 함께 철 인산염 광물(비비아나이트로 추정)과 철 황화물 광물(그레이자이트로 추정)을 찾아냈습니다. 연구진은 유기물이 낮은 온도에서 <strong>산화·환원 반응</strong>에 참여해 이 광물들을 만들었다고 해석합니다. 지구에서는 이런 반응을 흔히 미생물이 일으키며, 퇴적물 속 미생물이 비슷한 무늬를 남기기도 합니다.</p>
+
+          <div class="compare">
+            <div class="cmp-col">
+              <h4><i class="fa-solid fa-seedling"></i> 생물 기원이라면</h4>
+              <p>미생물이 유기물을 먹고 철과 황을 환원하면서 반응을 일으켰다는 해석. 지구의 퇴적층에서 흔히 보이는 방식입니다.</p>
+            </div>
+            <div class="cmp-col">
+              <h4><i class="fa-solid fa-flask"></i> 비생물 기원이라면</h4>
+              <p>생명 없이 화학 반응만으로 같은 광물이 생겼다는 해석. 연구진은 저온 조건에서는 가능성이 낮다고 보지만 배제하지는 않았습니다.</p>
+            </div>
+          </div>
+
+          <div class="note">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div><strong>주의해서 읽기</strong> 논문이 쓴 표현은 '잠재적 생명 흔적(potential biosignature)'이지 '생명 발견'이 아닙니다. 결론을 내리려면 채취한 시료를 지구로 가져와 실험실에서 정밀하게 분석해야 합니다.</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="wrap takeaway">
+      <h2><i class="fa-solid fa-scale-balanced"></i> 네 논문을 읽는 공통의 눈</h2>
+      <div class="tk-grid">
+        <div class="tk"><i class="fa-solid fa-chart-line"></i><h3>숫자의 크기를 본다</h3><p>3σ와 5σ, 오류율 0.1%와 실용 수준은 다릅니다. 한 단계 진전이 곧 완성은 아닙니다.</p></div>
+        <div class="tk"><i class="fa-solid fa-quote-left"></i><h3>논문의 표현을 본다</h3><p>'선호된다', '잠재적', '한 명의 환자'처럼 저자가 스스로 그은 한계가 결과만큼 중요합니다.</p></div>
+        <div class="tk"><i class="fa-solid fa-route"></i><h3>다음 검증을 본다</h3><p>더 많은 관측, 더 큰 칩, 더 많은 환자, 시료 회수. 각 연구에는 결론을 낼 다음 단계가 있습니다.</p></div>
+      </div>
+    </section>
+
+    <section id="refs" class="wrap refs">
+      <h2><i class="fa-solid fa-book"></i> 참고 논문</h2>
+      <ol>
+        <li>DESI Collaboration. <em>DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints.</em> arXiv:2503.14738 (2025). <a href="https://arxiv.org/abs/2503.14738" target="_blank" rel="noopener">arXiv <i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+        <li>Google Quantum AI and Collaborators. <em>Quantum error correction below the surface code threshold.</em> Nature 638, 920–926 (2025). <a href="https://doi.org/10.1038/s41586-024-08449-y" target="_blank" rel="noopener">doi:10.1038/s41586-024-08449-y <i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+        <li>Musunuru K., Ahrens-Nicklas R.C. 외. <em>Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease.</em> N Engl J Med 392, 2235–2243 (2025). <a href="https://doi.org/10.1056/NEJMoa2504747" target="_blank" rel="noopener">doi:10.1056/NEJMoa2504747 <i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+        <li>Hurowitz J.A. 외. <em>Redox-driven mineral and organic associations in Jezero Crater, Mars.</em> Nature 645, 332–340 (2025). <a href="https://doi.org/10.1038/s41586-025-09413-0" target="_blank" rel="noopener">doi:10.1038/s41586-025-09413-0 <i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><i class="fa-solid fa-image"></i> 이미지 출처: NASA/JPL-Caltech/MSSS (PIA26344, PIA26368, 퍼블릭 도메인) · KPNO/NOIRLab/NSF/AURA/P. Marenfeld (CC BY 4.0) · OJB Quantum (CC BY 4.0) · PDB 4OO8 시각화 Synpath (CC0)</p>
+      <p>이 페이지는 각 논문의 초록과 공개 자료를 바탕으로 쉽게 풀어 쓴 요약입니다. 정확한 내용은 원문을 확인하세요.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
